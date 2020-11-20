@@ -1,1 +1,1 @@
-Welcome to the di-framework wiki!
+Welcome to the Unity DI framework wiki!
