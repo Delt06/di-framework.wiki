@@ -3,6 +3,7 @@ You can specify where to get the dependencies from via the [`DependencySource`](
 
 Resolver follows the [injection rules](./Injection-Rules).
 
+## Editor
 Resolver has a custom editor, allowing to see all the dependencies it will be able (or not) to resolve:  
 ![Resolver Inspector](https://github.com/Delt06/di-framework/blob/master/Screenshots/resolver_inspector.jpg)
 
