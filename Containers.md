@@ -1,4 +1,3 @@
-# Containers
 Containers allows to setup global dependencies. Containers should be attached to a `RootDependencyContainer` as children.
 
 - `Children Dependency Container`: registers all active children.
