@@ -2,6 +2,7 @@ Unity DI Framework provides a convenient mechanism to inject dependencies into y
 
 ## Table of contents
 - [Resolver](./Resolver)
+  - [Resolver Custom Editor](./Resolver/Editor) 
 
 ### Note:
 - Developed with Unity 2019 LTS (2019.4.17f1)
