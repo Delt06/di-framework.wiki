@@ -1,4 +1,10 @@
-Containers allows to setup global dependencies. Containers should be attached to a `RootDependencyContainer` as children.
+Containers allow to setup global dependencies. 
+
+## Root Dependency Container
+`RootDependencyContainer` serves as an entry point to other containers. They should be attached to a `RootDependencyContainer` as children in order to work.  
+It is possible to have several `RootDependencyContainer`'s. Together they form a stack: a `RootDependencyContainer` that was registered the latest, will have the highest priority when resolving global dependencies.
+
+## Container Types
 
 - `Children Dependency Container`: registers all active children.
 - `List Dependency Container`: registers all the objects specified via the Inspector. Given a `GameObject` is selected, it allows to specify the exact component on it.
