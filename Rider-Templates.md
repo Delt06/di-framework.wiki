@@ -1,0 +1,1 @@
+Useful Rider Templates (macros) can be found [here](https://github.com/Delt06/di-framework/tree/master/Macros).
