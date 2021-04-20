@@ -1,9 +1,9 @@
 - General rules:
     - Value types, and `in`, `out`, `ref` parameters are not supported. 
 - Normal C# classes:
-    - injected through public constructors.
+    - Injected through public constructors.
 - `MonoBehaviour`'s:
-    - injected through *ALL* public methods named `Construct`. For example:
+    - Injected through *ALL* public methods named `Construct`. For example:
 ```c#
 public class Example : MonoBehaviour 
 {
