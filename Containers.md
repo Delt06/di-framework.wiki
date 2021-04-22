@@ -23,4 +23,4 @@ public sealed class CompositionRoot : DependencyContainerBase
 }
 ```
 
-*Note 1*: There is an order in which containers are queried. That is, if a container was not able to resolve the dependency, the next one will be queried. The order of containers is the same as in the Inspector.
+*Note*: There is an order in which containers are queried. That is, if a container was not able to resolve the dependency, the next one will be queried. The order of containers is the same as in the Inspector.
