@@ -8,3 +8,7 @@ Advantages:
 
 Disadvantages:
 - The need to frequently rebake DI data, which requires recompilation
+
+DI Settings (by default, located at `Assets/Resources`) allow to configure the baking process:
+- `Use Baked Data` - turns on and off usage of baked injection data. Given this option disabled, the framework will ignore any existing baked data.
+- `Baked Assemblies Regex` - a regular expression for the names of assemblies, which will be used for baking. For changes to take effect, a rebake is required.
