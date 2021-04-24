@@ -1,1 +1,1 @@
-Useful Rider Templates (macros) can be found [here](https://github.com/Delt06/di-framework/tree/master/Macros).
+Useful Live Templates (macros) for Rider IDE can be found [here](https://github.com/Delt06/di-framework/tree/master/Macros).
