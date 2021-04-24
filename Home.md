@@ -5,6 +5,7 @@ Unity DI Framework provides a convenient mechanism to inject dependencies into y
 - [Resolver](./Resolver)
 - [Dependency Source](./Dependency-Source)
 - [Containers](./Containers)
+- [Baking](./Baking)
 - [Code Stripping](./Code-Stripping)
 - [Rider Templates](./Rider-Templates)
 
