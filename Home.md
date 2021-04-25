@@ -7,6 +7,7 @@ Unity DI Framework provides a convenient mechanism to inject dependencies into y
 - [Containers](./Containers)
 - [Baking](./Baking)
 - [Code Stripping](./Code-Stripping)
+- [Performance](./Performance)
 - [Rider Templates](./Rider-Templates)
 
 ### Note:
