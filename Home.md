@@ -5,7 +5,7 @@ Unity DI Framework provides a convenient mechanism to inject dependencies into y
 - [Resolver](./Resolver)
 - [Dependency Source](./Dependency-Source)
 - [Containers](./Containers)
-- [Container Lifecycle](./Container Lifecycle)
+- [Container Lifecycle](./ContainerLifecycle)
 - [Baking](./Baking)
 - [Code Stripping](./Code-Stripping)
 - [Performance](./Performance)
