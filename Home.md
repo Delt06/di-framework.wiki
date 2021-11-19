@@ -5,10 +5,12 @@ Unity DI Framework provides a convenient mechanism to inject dependencies into y
 - [Resolver](./Resolver)
 - [Dependency Source](./Dependency-Source)
 - [Containers](./Containers)
+- [Container Lifecycle](./Container Lifecycle)
 - [Baking](./Baking)
 - [Code Stripping](./Code-Stripping)
 - [Performance](./Performance)
 - [Rider Templates](./Rider-Templates)
+
 
 ### Note:
 - Developed with Unity 2019 LTS (2019.4.17f1)
