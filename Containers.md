@@ -19,6 +19,7 @@ public sealed class CompositionRoot : DependencyContainerBase
         // Compose your dependencies here:
         // builder.Register(new T());
         // builder.Register<T>();
+        // builder.RegisterFromMethod((Dependency dep) => new MyObject(dep));
     }
 }
 ```
