@@ -17,9 +17,15 @@ public sealed class CompositionRoot : DependencyContainerBase
     protected override void ComposeDependencies(ContainerBuilder builder)
     {
         // Compose your dependencies here:
-        // builder.Register(new T());
-        // builder.Register<T>();
-        // builder.RegisterFromMethod((Dependency dep) => new MyObject(dep));
+        builder.Register(new T());
+        builder.Register<T>();
+        builder.RegisterFromMethod((Dependency dep) => new MyObject(dep));
+
+        // Can use fluent syntax:
+        builder
+            .Register<T1>()
+            .Register<T2>()
+            ;
     }
 }
 ```
