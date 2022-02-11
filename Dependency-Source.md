@@ -1,4 +1,4 @@
-`DependencySource` is an enum specify where to get dependencies from (can select several source simultaneously).  
+`DependencySource` values define where to get dependencies from. Multiple sources can be selected simultaneously (as it is a mask).  
 Source types:
 - `Local` - search in the local GameObject.
 - `Children` - search in the GameObject of the [Resolver](./Resolver) and all its children.
